@@ -1,0 +1,191 @@
+20:47:29 #86881 run 46307723000.1: 0s  Tphases=pr=0 end=0exit 0 
+20:47:47 #118033 run 46307716102.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 
+20:47:48 #117932 run 46307899519.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:47:52 #118084 run 46307892945.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:47:53 #118072 run 46307908493.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:48:01 #118088 run 46307909549.1: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+20:48:02 #118086 run 46308376562.1: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+20:48:04 #116645 run 46308380706.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:06 #118165 run 46308334360.1: 9s  Tphases=pr=0 refs=9 decide=9 lint=9 end=9exit 0 REJECTED
+without a comment
+20:48:06 #118333 run 46308277452.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:09 #118347 run 46308320124.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
+20:48:14 #76522 run 46308261912.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+20:48:14 #77296 run 46308389011.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+20:48:17 #77340 run 46308198196.1: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+20:48:17 #116078 run 46308229138.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:18 #77393 run 46308238173.1: 6s  Tphases=pr=0 refs=5 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+20:48:20 #116645 run 46307370007.1: 1s  Tphases=pr=0 end=1exit 0 skip: stale
+20:48:21 #117731 run 46307533010.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:21 #77483 run 46308226006.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+20:48:22 #117733 run 46308016470.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:25 #117744 run 46308084500.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:48:25 #117769 run 46307686865.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+20:48:26 #117779 run 46307856718.1: 4s  Tphases=pr=0 refs=3 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:48:28 #117816 run 46307955541.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:28 #117821 run 46307688834.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:31 #117840 run 46307481871.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:48:31 #117841 run 46307483697.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:48:32 #117853 run 46308025718.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:32 #117855 run 46307730527.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 
+20:48:33 #117857 run 46307948059.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:34 #117868 run 46307733012.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:35 #117879 run 46308153351.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:35 #117885 run 46307946664.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:36 #117900 run 46307641264.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:39 #117910 run 46308131349.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:39 #117930 run 46307672123.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:39 #117907 run 46308172794.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:40 #117920 run 46308055480.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:41 #117889 run 46308056358.1: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+20:48:42 #117931 run 46307732240.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:43 #117965 run 46308263048.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:44 #117986 run 46308261453.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:45 run 46307783965.1 (check-proof #118000): no artifact yet (try 1)
+20:48:45 #117938 run 46308021917.1: 4s  Tphases=pr=0 refs=3 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:48:45 #117990 run 46307970184.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:46 #117989 run 46308239612.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:47 #117999 run 46308086121.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:48 #118023 run 46307803059.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:48 #118019 run 46307825181.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:48 #118006 run 46307831283.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 
+20:48:50 #118004 run 46308221179.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+20:48:50 #118025 run 46308236845.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:52 #118030 run 46307853910.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:52 #118024 run 46308227276.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:48:52 #118034 run 46307873428.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:54 #118032 run 46307859413.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:48:54 #118036 run 46308030371.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:55 #118047 run 46308291840.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:56 #118049 run 46308134300.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:57 #118059 run 46307913403.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+20:48:57 #118062 run 46308320653.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:58 #118065 run 46308234410.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:58 #118071 run 46308030009.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:58 #118078 run 46308169793.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:48:59 #118080 run 46307915815.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:48:59 #118066 run 46308088036.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:49:01 run 46307783965.1 (check-proof #118000): no artifact yet (try 2)
+20:49:01 #118106 run 46308003165.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:49:02 #118090 run 46307985801.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:04 #118115 run 46308023843.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:05 #118126 run 46308356916.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+20:49:05 #118128 run 46308039169.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:49:07 #118127 run 46308107790.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:49:07 #118081 run 46308466981.1: 9s  Tphases=pr=0 refs=9 decide=9 lint=9 end=9exit 0 REJECTED
+without a comment
+20:49:08 #118089 run 46308398033.1: 10s  Tphases=pr=0 refs=10 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+20:49:08 #118108 run 46307944804.1: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+20:49:08 #118131 run 46308156179.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:09 #118142 run 46308074233.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:09 #118143 run 46308161828.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:10 #118153 run 46308047999.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:49:10 #118149 run 46308379356.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:49:12 #118162 run 46308179637.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 REJECTED
+without a comment
+20:49:12 #118171 run 46308096902.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:12 #118166 run 46308279754.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 
+20:49:13 #118174 run 46308273889.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:13 #118179 run 46308041124.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:15 #118180 run 46308221342.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:49:15 #118186 run 46308323782.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:49:16 #118190 run 46308125471.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+20:49:17 #118189 run 46308275124.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:17 #118185 run 46308069987.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+20:49:18 #118192 run 46308125462.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:49:19 #118204 run 46308480160.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 REJECTED
+without a comment
+20:49:19 #118200 run 46308128744.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:19 run 46307783965.1 (check-proof #118000): no artifact after 3 tries, left to the batch checker
+20:49:19 #118199 run 46308344884.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:49:21 #118198 run 46308334757.1: 7s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+20:49:22 #118205 run 46308166705.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:22 #118207 run 46308184337.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:23 #118193 run 46308507167.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:49:23 #118226 run 46308317474.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:23 #118220 run 46308190873.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+20:49:25 #118223 run 46308165307.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+20:49:26 #118209 run 46308163990.1: 6s  Tphases=pr=0 refs=6 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
